@@ -1,0 +1,88 @@
+/* Bonus Styles */
+.bonus-controls {
+    background-color: #f0f8ff;
+    border: 1px solid #28a745;
+    border-radius: 4px;
+    padding: 10px;
+}
+
+.bonus-controls .input-group {
+    margin-bottom: 10px;
+}
+
+.bonus-controls .form-group {
+    margin-bottom: 5px;
+}
+
+.bonus-controls label.small {
+    font-size: 0.85em;
+    font-weight: 600;
+    color: #495057;
+    margin-bottom: 2px;
+}
+
+/* Bonus display in table */
+.text-success {
+    color: #28a745 !important;
+    font-weight: 500;
+}
+
+/* Bonus section in challenge edit */
+.challenge-edit-form .bonus-controls {
+    transition: all 0.3s ease;
+}
+
+.challenge-edit-form .bonus-controls:hover {
+    box-shadow: 0 2px 4px rgba(40, 167, 69, 0.1);
+}
+
+/* Bulk edit bonus section */
+#bulk-edit-form .bonus-controls {
+    opacity: 1;
+    transition: opacity 0.3s ease;
+}
+
+#bulk-edit-form .bonus-controls[disabled] {
+    opacity: 0.6;
+}
+
+/* Bonus type selector */
+.bonus-controls .custom-select {
+    border-color: #28a745;
+}
+
+.bonus-controls .custom-select:focus {
+    border-color: #1e7e34;
+    box-shadow: 0 0 0 0.2rem rgba(40, 167, 69, 0.25);
+}
+
+/* Bonus value input */
+.bonus-controls input[type="number"] {
+    border-color: #28a745;
+}
+
+.bonus-controls input[type="number"]:focus {
+    border-color: #1e7e34;
+    box-shadow: 0 0 0 0.2rem rgba(40, 167, 69, 0.25);
+}
+
+/* Bonus unit display */
+#bulk-bonus-unit, .challenge-bonus-unit {
+    background-color: #d4edda;
+    border-color: #28a745;
+    color: #155724;
+    font-weight: 600;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .bonus-controls .row {
+        margin-left: -5px;
+        margin-right: -5px;
+    }
+    
+    .bonus-controls .col-6 {
+        padding-left: 5px;
+        padding-right: 5px;
+    }
+}

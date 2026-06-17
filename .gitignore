@@ -1,0 +1,8 @@
+# macOS / Python junk (un-anchored: catches every subdirectory, incl. migrations/)
+.DS_Store
+__pycache__/
+*.pyc
+
+# Claude Code
+.claude/
+CLAUDE.md
